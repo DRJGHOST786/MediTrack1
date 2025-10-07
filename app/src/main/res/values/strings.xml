@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">medi1</string>
+    
+    <!-- Treatment History -->
+    <string name="treatment_history">Treatment History</string>
+    <string name="no_treatments_found">No treatment history found</string>
+    <string name="back">Back</string>
+    
+    <!-- Status -->
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_cancelled">Cancelled</string>
+    
+    <!-- Labels -->
+    <string name="label_symptoms">Symptoms: %1$s</string>
+    <string name="label_vet">Vet: %1$s</string>
+    <string name="label_prescription">Prescription: %1$s</string>
+    
+    <!-- Bill List -->
+    <string name="unknown_farmer">Unknown Farmer</string>
+    <string name="due_date_format">Due: %1$s</string>
+    <string name="due_date_unknown">Due: %1$s (Invalid Date)</string>
+    <string name="no_due_date">No due date</string>
+    <string name="date_error">Date error</string>
+    <string name="item_count">%1$d item%2$s • %3$s</string>
+    <string name="medicine">medicine</string>
+    <string name="medicines">medicines</string>
+    <string name="treatment">treatment</string>
+    <string name="treatments">treatments</string>
+    
+    <!-- Batch Management -->
+    <string name="batch_management">Batch Management</string>
+    <string name="batch_management_description">Here you can manage all your batches.</string>
+    <string name="add_batch">Add Batch</string>
+    <string name="create_new_batch">Create New Batch</string>
+    <string name="no_batches_found">No batches found</string>
+    
+    <!-- Form Validation -->
+    <string name="error_field_required">This field is required</string>
+    
+    <!-- Empty States -->
+    <string name="empty_state_icon">Empty State Icon</string>
+    <string name="no_items_available">No Items Available</string>
+    <string name="no_items_available_description">There are currently no items to display.</string>
+    <string name="retry">Retry</string>
+</resources>

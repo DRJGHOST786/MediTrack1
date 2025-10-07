@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing Colors -->
+    <color name="black">#FF000000</color>
+    <color name="light_grey">#C2666464</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#00A859</color>
+    <color name="secondary">#0D97C9</color>
+    <color name="orange">#FD5E2E</color>
+    
+    <!-- Status Colors -->
+    <color name="green_500">#4CAF50</color>
+    <color name="red_500">#F44336</color>
+    <color name="orange_500">#FF9800</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="teal_700">#00796B</color>
+    
+    <!-- Gray Scale -->
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    
+    <!-- Status Backgrounds -->
+    <color name="bg_status_paid">#4CAF50</color>
+    <color name="bg_status_pending">#FFC107</color>
+    <color name="bg_status_cancelled">#F44336</color>
+    <color name="bg_status_completed">#4CAF50</color>
+    <color name="bg_status_in_progress">#2196F3</color>
+    <color name="bg_status_refunded">#2196F3</color>
+    <color name="bg_status_overdue">#F44336</color>
+    
+    <!-- UI Colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="colorPrimary">@color/secondary</color>
+    <color name="primaryColor">#6200EE</color>
+    <color name="textSecondary">#757575</color>
+    
+    <!-- Logo Background Colors -->
+    <color name="dairy_product_logo_background">#FFFFFF</color>
+    <color name="farmer_logo_background">#FFFFFF</color>
+    <color name="farm_manager_logo_background">#FFFFFF</color>
+    <color name="meditrack_logo_background">#FFFFFF</color>
+    <color name="meditrack_logo1_background">#FFFFFF</color>
+    <color name="vet_logo_background">#FFFFFF</color>
+    <color name="pharmacist_logo_background">#FFFFFF</color>
+    
+    <!-- Additional Colors -->
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+</resources>

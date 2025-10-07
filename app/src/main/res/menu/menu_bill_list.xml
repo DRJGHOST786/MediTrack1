@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="ifRoom|collapseActionView" />
+        
+    <item
+        android:id="@+id/action_filter"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Filter"
+        app:showAsAction="ifRoom">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/action_filter_all"
+                    android:title="All Bills"
+                    android:checked="true" />
+                <item
+                    android:id="@+id/action_filter_pending"
+                    android:title="Pending" />
+                <item
+                    android:id="@+id/action_filter_paid"
+                    android:title="Paid" />
+                <item
+                    android:id="@+id/action_filter_overdue"
+                    android:title="Overdue" />
+            </group>
+        </menu>
+    </item>
+    
+</menu>

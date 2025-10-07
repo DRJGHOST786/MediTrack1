@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="EmptyStateView">
+ // Or the name of the custom view being used        <attr name="emptyIcon" format="reference" />
+        <attr name="emptyText" format="string" />
+    </declare-styleable>
+
+</resources>
