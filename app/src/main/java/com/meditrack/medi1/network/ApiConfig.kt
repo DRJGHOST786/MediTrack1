@@ -5,13 +5,13 @@ object ApiConfig {
     // IMPORTANT: Update the port number to match your backend server
     
     // Option 1: For Android Emulator (testing on emulator)
-    const val BASE_URL = "http://10.0.2.2:8080/api/"
+    //const val BASE_URL = "http://10.0.2.2:8080/api/"
     
     // Option 2: For Real Device (uncomment and add your computer's IP)
-    // const val BASE_URL = "http://192.168.1.XXX:8080/api/"
+    const val BASE_URL = "http://192.168.1.19:8080/api/"
     
     // Option 3: For Production (uncomment when deploying)
-    // const val BASE_URL = "https://your-domain.com/api/"
+    // const val BASE_URL = "https://meditrack-backend-7r3r.onrender.com/api/"
     
     const val TIMEOUT_SECONDS = 30L
     

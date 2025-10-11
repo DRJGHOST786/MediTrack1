@@ -23,7 +23,7 @@ object AuthManager {
     private var currentUser: User? = null
     
     // Toggle between API and demo mode
-    var useDemoMode = false  // Set to true for demo mode, false for API mode
+    var useDemoMode = true     // Set to true for demo mode, false for API mode
 
     fun initialize(context: Context) {
         sharedPreferences = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
